@@ -1,0 +1,29 @@
+{
+  "compilerOptions": {
+    /* Configuración de Entorno */
+    "target": "ESNext",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "lib": ["ESNext"],
+    "types": ["node"],
+
+    /* Estructura de Archivos */
+    "rootDir": "./src",
+    "outDir": "./dist",
+
+    /* Opciones de Interoperabilidad (VITAL) */
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+    "skipLibCheck": true,
+
+    /* Nivel de Estricto */
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    
+    /* Desactivamos la que te daba error */
+    "verbatimModuleSyntax": false, 
+    "isolatedModules": true
+  },
+  "include": ["src/**/*"],
+  "exclude": ["node_modules"]
+}

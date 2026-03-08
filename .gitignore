@@ -1,0 +1,19 @@
+# Dependencias (NUNCA SUBIR ESTO)
+node_modules/
+jspm_packages/
+
+# Archivos de configuración personal / secretos
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Carpetas de compilación
+dist/
+build/
+.cache/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
